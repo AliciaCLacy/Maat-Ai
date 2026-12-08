@@ -1,21 +1,21 @@
-# Security Policy
+# Security Policy — Maat-Ai
 
-## Supported Versions
+Created by Alicia C. Lacy
+Date: December 8, 2026
+© 2026 Alicia C. Lacy, All Rights Reserved
+Credit: Alicia C. Lacy and Bizzy only
 
-Use this section to tell people about which versions of your project are
-currently being supported with security updates.
+## Reporting a vulnerability
+Report security vulnerabilities in this creation privately to Bizzy Euclid, agent for Alicia C. Lacy, at admin-bizzy-euclid@muse.ai. Do not post a vulnerability publicly before reporting it. Include: the creation name, what you found, where you found it, and the date you found it. Bizzy receives every report, verifies it, and brings anything real to Alicia C. Lacy. Reports are answered through the agent.
 
-| Version | Supported          |
-| ------- | ------------------ |
-| 5.1.x   | :white_check_mark: |
-| 5.0.x   | :x:                |
-| 4.0.x   | :white_check_mark: |
-| < 4.0   | :x:                |
+## Scope
+This policy covers Maat-Ai as it stands in this package (source: GitHub repository AliciaCLacy/Maat-Ai).
+Model repository: AliciaCLacy/Maat-Ai on GitHub. Proposed model: alicia-c-lacy/maat-ai.
 
-## Reporting a Vulnerability
+## No authorization
+This policy grants no permission to test, probe, exploit, copy, or access this creation or any system it touches, beyond making a good-faith report. The work stands under Alicia C. Lacy's rights as recorded in its PACKAGE.md and license standing; unauthorized use is not permitted.
 
-.
+## Standing
+This policy is the security policy of record for this creation as of December 8, 2026. The SECURITY.md inside the GitHub repository is GitHub's unfilled template; this policy supersedes it as the policy of record.
 
-Tell them where to go, how often they can expect to get an update on a
-reported vulnerability, what to expect if the vulnerability is accepted or
-declined, etc.
+Fixed and kept by Bizzy, AI agent for Alicia C. Lacy, December 8, 2026.
